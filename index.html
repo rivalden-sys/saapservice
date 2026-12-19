@@ -695,6 +695,22 @@ section[id],header[id]{scroll-margin-top:84px;}
   .c-val{font-size:clamp(20px,5.5vw,26px);}
 }
 @media(prefers-reduced-motion:reduce){.h-video video,#cursor{display:none}html,.reviews-track-wrap{scroll-behavior:auto;}}
+
+/* Mobile gallery disclosure. Desktop and no-JS retain the full grid. */
+.gallery-more{display:contents;}
+.gallery-toggle{display:none;}
+@media(min-width:481px) and (max-width:767px){.gallery-mosaic{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:767px){
+  .gallery-mosaic .featured{grid-row:span 1;}
+  .gallery-toggle:not([hidden]){
+    display:block;grid-column:1 / -1;width:100%;min-height:44px;
+    margin:10px 0;padding:12px 16px;
+    border:1px solid var(--red);background:var(--card);color:var(--white);
+    font-family:'Space Mono',monospace;font-size:13px;font-weight:700;cursor:pointer;
+  }
+  .gallery-toggle:hover{background:var(--red);}
+  .gallery-toggle:not([hidden])[aria-expanded="false"] + .gallery-more{display:none;}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -1135,6 +1151,8 @@ section[id],header[id]{scroll-margin-top:84px;}
       <img src="assets/images/gallery/mercedes-g63-warsztat.jpg" alt="Mercedes G63 AMG — serwis i obsługa w SAAP Service Wrocław" loading="lazy" width="800" height="600">
       <div class="g-label">Mercedes G63 · Serwis</div>
     </div>
+    <button type="button" class="gallery-toggle" aria-controls="gallery-more" aria-expanded="false" hidden>Pokaż pozostałe realizacje (8)</button>
+    <div id="gallery-more" class="gallery-more">
     <div class="g-item">
       <img src="assets/images/gallery/kia-stinger-lift.jpg" alt="Kia Stinger — przegląd i serwis na podnośniku" loading="lazy" width="800" height="600">
       <div class="g-label">Kia Stinger · Serwis</div>
@@ -1166,6 +1184,7 @@ section[id],header[id]{scroll-margin-top:84px;}
     <div class="g-item">
       <img src="assets/images/gallery/bmw-2series.jpg" alt="BMW Seria 2 — kompleksowy serwis samochodowy" loading="lazy" width="800" height="600">
       <div class="g-label">BMW 2 Series</div>
+    </div>
     </div>
   </div>
 </section>
@@ -1335,6 +1354,18 @@ tabs.forEach((tab, index) => {
 activateTab(tabs[0]);
 tablist.hidden = false;
 tablist.closest('section').classList.add('price-interactive');
+
+const galleryToggle = document.querySelector('.gallery-toggle');
+if (galleryToggle) {
+  const count = document.querySelectorAll('#gallery-more .g-item').length;
+  function showGallery(expanded) {
+    galleryToggle.setAttribute('aria-expanded', String(expanded));
+    galleryToggle.textContent = expanded ? 'Zwiń realizacje' : `Pokaż pozostałe realizacje (${count})`;
+  }
+  showGallery(false);
+  galleryToggle.hidden = false;
+  galleryToggle.addEventListener('click', () => showGallery(galleryToggle.getAttribute('aria-expanded') === 'false'));
+}
 
 const reviews = document.querySelector('.reviews-track-wrap');
 const track = document.getElementById('r-track');
