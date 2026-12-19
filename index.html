@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="pl" style="scroll-behavior: smooth;"><head>
+<!DOCTYPE html><html lang="pl"><head>
 
 
 <meta charset="UTF-8">
@@ -15,7 +15,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>SAAP Service — Premium Serwis Samochodowy Wrocław</title>
 <meta name="description" content="SAAP Service – premium serwis samochodowy we Wrocławiu. Mechanika, diagnostyka, wulkanizacja. ul. Przesmyckiego 25. Tel: 576 196 906">
-<link rel="icon" href="assets/images/logo/favicon.ico">
+<link rel="icon" type="image/png" href="assets/images/logo/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Space+Mono:wght@400;700&amp;family=Barlow:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
@@ -231,13 +231,12 @@ nav.sc{
   font-family:'Space Mono',monospace;font-size:12px;letter-spacing:4px;
   text-transform:uppercase;color:var(--red);
   margin-bottom:24px;
-  opacity:0;transform:translateY(10px);
+
 }
 .h-title{
   font-family:'Bebas Neue',sans-serif;
   font-size:clamp(80px,13vw,180px);
   line-height:.85;letter-spacing:2px;
-  clip-path:inset(100% 0 0 0);
 }
 .h-title img{max-width:100%;height:auto;width:auto;}
 .h-title .r{color:var(--red);}
@@ -245,7 +244,6 @@ nav.sc{
   font-family:'Bebas Neue',sans-serif;
   font-size:clamp(16px,2.4vw,32px);
   letter-spacing:8px;color:var(--gray);
-  clip-path:inset(100% 0 0 0);
   margin-bottom:48px;
   margin-top:8px;
 }
@@ -255,7 +253,7 @@ nav.sc{
 .h-bottom{
   display:flex;align-items:flex-end;justify-content:space-between;
   flex-wrap:wrap;gap:40px;
-  opacity:0;transform:translateY(16px);
+
 }
 .h-btns{display:flex;gap:14px;align-items:center;flex-wrap:wrap;}
 
@@ -294,11 +292,10 @@ nav.sc{
 @media(pointer:fine){.cennik-tab{}}
 .cennik-tab:hover{color:var(--white);border-color:var(--gray3);}
 .cennik-tab.active{color:var(--white);background:var(--red);border-color:var(--red);}
-.cennik-panel{display:none;}
-.cennik-panel.active{display:block;}
-.cennik-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;}
-@media(max-width:1000px){.cennik-grid{grid-template-columns:1fr;}}
-.cn-card{background:var(--card);border:1px solid var(--red-border);padding:32px;opacity:0;transform:translateY(16px);}
+.cennik-panel{display:block;}
+.cennik-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;}
+@media(max-width:1000px){.cennik-grid{grid-template-columns:minmax(0,1fr);}}
+.cn-card{background:var(--card);border:1px solid var(--red-border);padding:32px;}
 .cn-card-title{font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:2px;color:var(--white);margin-bottom:20px;padding-bottom:12px;border-bottom:1px solid var(--red-border);display:flex;align-items:center;gap:10px;}
 .cn-card-title .cn-icon{width:22px;height:22px;flex-shrink:0;}
 .cn-row{display:flex;justify-content:space-between;align-items:baseline;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.04);font-size:14px;}
@@ -313,7 +310,7 @@ nav.sc{
 .cn-table td:last-child{color:var(--white);font-weight:500;text-align:right;white-space:nowrap;}
 .cn-note{font-family:'Space Mono',monospace;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--red);margin-top:16px;padding:14px 16px;background:var(--card2);border-left:2px solid var(--red);font-weight:400;}
 .cn-sub-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:8px;}
-@media(max-width:768px){.cn-sub-grid{grid-template-columns:1fr;}}
+@media(max-width:768px){.cn-sub-grid{grid-template-columns:minmax(0,1fr);}}
 .cn-sub-title{font-family:'Space Mono',monospace;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--white);margin-bottom:12px;}
 
 /* ── TICKER ────────────────────────────────────────────────── */
@@ -342,11 +339,11 @@ section{padding:112px 64px;}
 .s-label{
   font-family:'Space Mono',monospace;font-size:12px;letter-spacing:4px;
   text-transform:uppercase;color:var(--red);margin-bottom:14px;
-  opacity:0;transform:translateY(10px);
+
 }
 .s-title{
   font-family:'Bebas Neue',sans-serif;font-size:clamp(44px,7vw,96px);line-height:.88;
-  color:var(--white);opacity:0;transform:translateY(20px);margin-bottom:64px;
+  color:var(--white);margin-bottom:64px;
 }
 .s-title .r{color:var(--red);}
 
@@ -382,7 +379,7 @@ section{padding:112px 64px;}
 @media(max-width:900px){.about-stats{grid-template-columns:1fr 1fr;}}
 .a-stat{
   background:var(--card);border:1px solid var(--red-border);
-  padding:28px 20px;opacity:0;transform:translateY(16px);
+  padding:28px 20px;
 }
 .a-stat .n{font-family:'Bebas Neue',sans-serif;font-size:48px;color:var(--red);line-height:1;display:block;}
 .a-stat .u{font-family:'Space Mono',monospace;font-size:12px;color:var(--red);}
@@ -395,7 +392,7 @@ section{padding:112px 64px;}
 @media(max-width:520px){.why-grid{grid-template-columns:1fr;}}
 .why-card{
   background:var(--card);border:1px solid var(--red-border);
-  padding:44px 36px;opacity:0;transform:translateY(20px);
+  padding:44px 36px;
   transition:border-color .3s,background .3s;
   position:relative;overflow:hidden;
 }
@@ -414,7 +411,7 @@ section{padding:112px 64px;}
 .sv-block{
   display:grid;grid-template-columns:440px 1fr;
   border:1px solid var(--red-border);margin-bottom:3px;
-  opacity:0;transform:translateY(20px);overflow:hidden;
+  overflow:hidden;
   transition:border-color .35s;align-items:stretch;
 }
 .sv-block:hover{border-color:rgba(139,0,0,.42);}
@@ -500,7 +497,7 @@ section{padding:112px 64px;}
 
 .g-item{
   position:relative;overflow:hidden;border:1px solid var(--red-border);
-  opacity:0;transform:translateY(14px);
+
 }
 .g-item.featured{grid-column:span 2;grid-row:span 2;}
 @media(max-width:700px){.g-item.featured{grid-column:span 2;grid-row:span 1;}}
@@ -656,6 +653,48 @@ footer{
 }
 .f-sl:hover{border-color:var(--red);background:var(--red-glow2);}
 .f-sl svg{width:14px;height:14px;fill:var(--red);display:block;}
+
+[hidden]{display:none!important;}
+section[id],header[id]{scroll-margin-top:84px;}
+:focus-visible{outline:2px solid #fff;outline-offset:3px;}
+.cennik-tabs{flex-wrap:wrap;}
+.price-interactive .price-fallback-title{display:none;}
+.price-fallback-title{margin:0 0 1rem;}
+.cennik-panel + .cennik-panel{margin-top:24px;}
+.price-interactive .cennik-panel + .cennik-panel{margin-top:0;}
+.reviews-track-wrap{margin:0;padding:0;overflow-x:auto;touch-action:auto;scroll-snap-type:x mandatory;}
+.reviews-track{--review-columns:3;gap:12px;}
+.r-card{min-width:0;flex:0 0 calc((100% - (var(--review-columns) - 1) * 12px) / var(--review-columns));scroll-snap-align:start;overflow-wrap:anywhere;}
+.r-btn{color:var(--white);}
+.r-btn[aria-disabled=true]{opacity:.45;cursor:default;}
+.directions-link{display:inline-block;margin-top:8px;color:var(--white);text-decoration:underline;text-underline-offset:.2em;padding:8px 0;}
+@media(max-width:1024px){.reviews-track{--review-columns:2;}}
+@media(max-width:680px){.reviews-track{--review-columns:1;}}
+@media(max-width:900px){
+  nav{z-index:300;}
+  .contact-grid{grid-template-columns:minmax(0,1fr);}
+  .c-body{min-width:0;}
+  .c-val{overflow-wrap:anywhere;}
+  .c-pin-label{text-align:center;padding-inline:12px;}
+  .burger{position:absolute;top:50%;right:24px;transform:translateY(-50%);width:44px;height:44px;}
+  .mobile-menu{overflow:auto;justify-content:safe center;padding:78px 16px 16px;}
+  html:not(.has-mobile-menu) nav{position:static;flex-wrap:wrap;gap:10px;}
+  html:not(.has-mobile-menu) .nlinks{display:flex;flex-wrap:wrap;gap:10px 16px;}
+}
+@media(min-width:901px) and (max-width:1180px){
+  nav,nav.sc{padding-inline:24px;}
+  .nlinks{gap:16px;}
+}
+@media(max-width:480px){
+  .g-item.featured{grid-column:span 1;}
+  .cn-card{padding:16px;}
+  .cn-table th,.cn-table td{padding:8px 4px;}
+  .cn-table th{letter-spacing:.7px;overflow-wrap:anywhere;}
+  .cn-row .cn-name{min-width:0;overflow-wrap:anywhere;padding-right:8px;}
+  .c-card{gap:12px;padding:16px;}
+  .c-val{font-size:clamp(20px,5.5vw,26px);}
+}
+@media(prefers-reduced-motion:reduce){.h-video video,#cursor{display:none}html,.reviews-track-wrap{scroll-behavior:auto;}}
 </style>
 <script type="application/ld+json">
 {
@@ -685,12 +724,7 @@ footer{
       "closes": "17:00"
     }
   ],
-  "priceRange": "$$",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": "13"
-  }
+  "priceRange": "$$"
 }
 </script>
 </head>
@@ -708,20 +742,20 @@ footer{
     <li><a href="#reviews">Opinie</a></li>
     <li><a href="#contact">Kontakt</a></li>
   </ul>
-  <a href="#contact" class="ncta">Umów Wizytę</a>
-</nav>
-<button class="burger" id="burger" aria-label="Menu">
+  <a href="#contact" class="ncta">Kontakt i dojazd</a>
+  <button type="button" class="burger" id="burger" aria-label="Otwórz menu" aria-controls="mobile-menu" aria-expanded="false" hidden>
   <span></span><span></span><span></span>
 </button>
+</nav>
 
-<div class="mobile-menu" id="mobile-menu">
+<div class="mobile-menu" id="mobile-menu" hidden>
   <a href="#about" class="m-link">O Nas</a>
   <a href="#cennik" class="m-link">Cennik</a>
   <a href="#services" class="m-link">Usługi</a>
   <a href="#gallery" class="m-link">Realizacje</a>
   <a href="#reviews" class="m-link">Opinie</a>
   <a href="#contact" class="m-link">Kontakt</a>
-  <a href="#contact" class="m-cta m-link">Umów Wizytę</a>
+  <a href="#contact" class="m-cta m-link">Kontakt i dojazd</a>
 </div>
 
 <!-- HERO -->
@@ -746,11 +780,9 @@ footer{
   <div class="h-bottom" id="h-bot">
     <div class="h-btns">
       <a href="tel:+48576196906" class="btn-red" id="main-btn">576 196 906</a>
-      <a href="#contact" class="btn-ghost">Umów Wizytę</a>
+      <a href="#contact" class="btn-ghost">Kontakt i dojazd</a>
     </div>
     <div class="h-stats">
-      <div class="h-stat"><span class="num counter" data-target="5">5</span><span class="lbl">Lat<br>Doświadczenia</span></div>
-      <div class="h-stat"><span class="num counter" data-target="200">200</span><span class="lbl">Zadowolonych<br>Klientów</span></div>
       <div class="h-stat"><span class="num counter" data-target="8">8</span><span class="lbl">Usług<br>w Ofercie</span></div>
     </div>
   </div>
@@ -762,12 +794,12 @@ footer{
 <section id="cennik">
   <div class="s-label">Cennik</div>
   <div class="s-title">NASZE <span class="r">CENY</span></div>
-  <div class="cennik-tabs">
-    <div class="cennik-tab active" data-tab="opony">Opony &amp; Koła</div>
-    <div class="cennik-tab" data-tab="mechanika">Mechanika</div>
+  <div class="cennik-tabs" role="tablist" aria-label="Kategorie cennika" hidden>
+    <button type="button" class="cennik-tab active" role="tab" id="price-opony" aria-controls="tab-opony" aria-selected="true">Opony &amp; Koła</button>
+    <button type="button" class="cennik-tab" role="tab" id="price-mechanika" aria-controls="tab-mechanika" aria-selected="false" tabindex="-1">Mechanika</button>
   </div>
 
-  <div class="cennik-panel active" id="tab-opony">
+  <div class="cennik-panel" id="tab-opony"><h3 class="price-fallback-title">Opony i koła</h3>
     <div class="cennik-grid">
       <div class="cn-card">
         <div class="cn-card-title"><span class="cn-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"> <circle cx="12" cy="12" r="10.5" stroke="#8B0000" stroke-width="2.5" fill="none"></circle> <circle cx="12" cy="12" r="7.5" stroke="#8B0000" stroke-width="1.2" fill="none"></circle> <circle cx="12" cy="12" r="3.2" stroke="#8B0000" stroke-width="1.2" fill="none"></circle> <circle cx="12" cy="12" r="1.4" fill="#8B0000"></circle> <path d="M11.2 9.0 L11.0 4.8 L13.0 4.8 L12.8 9.0 Z" fill="#8B0000"></path> <path d="M13.5 10.2 L17.2 7.2 L18.4 8.9 L14.5 11.5 Z" fill="#8B0000"></path> <path d="M13.2 13.2 L16.5 16.8 L15.0 18.0 L11.8 14.2 Z" fill="#8B0000"></path> <path d="M10.8 13.2 L7.5 16.8 L9.0 18.0 L12.2 14.2 Z" fill="#8B0000"></path> <path d="M10.5 10.2 L6.8 7.2 L5.6 8.9 L9.5 11.5 Z" fill="#8B0000"></path> <circle cx="12" cy="7.2" r="0.6" fill="#8B0000" opacity="0.6"></circle> <circle cx="15.6" cy="9.4" r="0.6" fill="#8B0000" opacity="0.6"></circle> <circle cx="14.3" cy="13.6" r="0.6" fill="#8B0000" opacity="0.6"></circle> <circle cx="9.7" cy="13.6" r="0.6" fill="#8B0000" opacity="0.6"></circle> <circle cx="8.4" cy="9.4" r="0.6" fill="#8B0000" opacity="0.6"></circle> </svg></span> Naprawa</div>
@@ -836,7 +868,7 @@ footer{
     </div>
   </div>
 
-  <div class="cennik-panel" id="tab-mechanika">
+  <div class="cennik-panel" id="tab-mechanika"><h3 class="price-fallback-title">Mechanika</h3>
     <div class="cennik-grid">
       <div class="cn-card">
         <div class="cn-card-title"><span class="cn-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#8B0000"> <path d="M15.5 2a4.5 4.5 0 00-4.36 5.62L3.22 15.54a2.5 2.5 0 000 3.54l1.7 1.7a2.5 2.5 0 003.54 0l7.92-7.92A4.5 4.5 0 0021.5 7.5c0-.42-.06-.83-.16-1.22l-2.6 2.6-1.62-.54-.54-1.62 2.6-2.6A4.5 4.5 0 0015.5 2zM5.5 17a1 1 0 110 2 1 1 0 010-2z"></path> </svg></span> Serwis Okresowy</div>
@@ -945,12 +977,7 @@ footer{
         <p>Pełna transparentność kosztów przed naprawą. Bez niespodzianek przy odbiorze. Szybka komunikacja, realne terminy.</p>
         <p>BMW M3, Audi RS3, Kia Stinger, Mercedes G63, Lancia Delta — każde auto zasługuje na tę samą uwagę i precyzję.</p>
       </div>
-      <div class="about-stats">
-        <div class="a-stat"><span class="n counter" data-target="5">5</span><span class="l">Lat na rynku</span></div>
-        <div class="a-stat"><span class="n counter" data-target="200">200</span><span class="l">Projektów rocznie</span></div>
-        <div class="a-stat"><span class="n counter" data-target="5">5</span><span class="l">Gwiazdki Google</span></div>
-        <div class="a-stat"><span class="n counter" data-target="100">100</span><span class="u">%</span><span class="l">Transparentna wycena</span></div>
-      </div>
+
     </div>
   </div>
 </section>
@@ -1017,7 +1044,7 @@ footer{
       <div class="sv-name">Diagnostyka<br>Komputerowa</div>
       <div class="sv-desc">Pełna diagnostyka silnika, elektryki i układów sterowania. Kasujemy kody błędów, czytamy parametry na żywo — wykrywamy usterki których inne serwisy nie znajdą.</div>
       <div class="sv-tags"><span class="sv-tag">Silnik</span><span class="sv-tag">OBD</span><span class="sv-tag">Elektryka</span><span class="sv-tag">Wszystkie Marki</span></div>
-      <a href="#contact" class="sv-btn" data-tel="+48576196906">→ Umów Diagnostykę</a>
+      <a href="#contact" class="sv-btn">→ Kontakt z serwisem</a>
     </div>
   </div>
 
@@ -1028,7 +1055,7 @@ footer{
       <div class="sv-name">Mechanika<br>Samochodowa</div>
       <div class="sv-desc">Kompleksowe naprawy mechaniczne: silnik, skrzynia biegów, rozrząd, układ kierowniczy i zawieszenie. Od wymiany oleju po pełny remont jednostki napędowej.</div>
       <div class="sv-tags"><span class="sv-tag">Silnik</span><span class="sv-tag">Zawieszenie</span><span class="sv-tag">Rozrząd</span><span class="sv-tag">Układ Kierowniczy</span></div>
-      <a href="#contact" class="sv-btn" data-tel="+48576196906">→ Umów Naprawę</a>
+      <a href="#contact" class="sv-btn">→ Kontakt z serwisem</a>
     </div>
   </div>
 
@@ -1039,7 +1066,7 @@ footer{
       <div class="sv-name">Naprawa<br>Hamulców</div>
       <div class="sv-desc">Wymiana klocków, tarcz, zacisków. Sportowe zestawy hamulcowe — Zimmermann, Brembo. Pełna regeneracja układu hamulcowego dla każdej marki.</div>
       <div class="sv-tags"><span class="sv-tag">Klocki</span><span class="sv-tag">Tarcze</span><span class="sv-tag">Zaciski</span><span class="sv-tag">Sport</span></div>
-      <a href="#contact" class="sv-btn" data-tel="+48576196906">→ Umów Naprawę</a>
+      <a href="#contact" class="sv-btn">→ Kontakt z serwisem</a>
     </div>
   </div>
 
@@ -1050,7 +1077,7 @@ footer{
       <div class="sv-name">Wulkanizacja<br>&amp; Koła</div>
       <div class="sv-desc">Wymiana i wyważanie opon, montaż felg sportowych. Zmiana sprężyn i zestawów kół. Robimy to w pół dnia — nawet w ostatniej chwili.</div>
       <div class="sv-tags"><span class="sv-tag">Opony</span><span class="sv-tag">Felgi</span><span class="sv-tag">Wyważanie</span><span class="sv-tag">Sprężyny</span></div>
-      <a href="#contact" class="sv-btn" data-tel="+48576196906">→ Umów Wymianę</a>
+      <a href="#contact" class="sv-btn">→ Kontakt z serwisem</a>
     </div>
   </div>
 
@@ -1061,7 +1088,7 @@ footer{
       <div class="sv-name">Detailing<br>Samochodu</div>
       <div class="sv-desc">Profesjonalne czyszczenie i pielęgnacja nadwozia i wnętrza. Twoje auto wyjeżdża w stanie lepszym niż przyjechało — każdy detal dopracowany do perfekcji.</div>
       <div class="sv-tags"><span class="sv-tag">Detailing</span><span class="sv-tag">Wnętrze</span><span class="sv-tag">Pielęgnacja</span></div>
-      <a href="#contact" class="sv-btn" data-tel="+48576196906">→ Umów Detailing</a>
+      <a href="#contact" class="sv-btn">→ Kontakt z serwisem</a>
     </div>
   </div>
 
@@ -1072,7 +1099,7 @@ footer{
       <div class="sv-name">Elektryka<br>Samochodowa</div>
       <div class="sv-desc">Naprawa szyb elektrycznych, lusterek, instalacji elektrycznej. Wymiana wycieraczek i filtrów kabinowych. Diagnostyka układów elektrycznych.</div>
       <div class="sv-tags"><span class="sv-tag">Szyby</span><span class="sv-tag">Lusterka</span><span class="sv-tag">Wycieraczki</span><span class="sv-tag">Filtry</span></div>
-      <a href="#contact" class="sv-btn" data-tel="+48576196906">→ Umów Naprawę</a>
+      <a href="#contact" class="sv-btn">→ Kontakt z serwisem</a>
     </div>
   </div>
 
@@ -1083,7 +1110,7 @@ footer{
       <div class="sv-name">Naprawa<br>Nadwozia</div>
       <div class="sv-desc">Naprawy karoserii i elementów nadwozia. Przywracamy auta do stanu fabrycznego po kolizjach i uszkodzeniach mechanicznych.</div>
       <div class="sv-tags"><span class="sv-tag">Karoseria</span><span class="sv-tag">Kolizje</span><span class="sv-tag">Blacharstwo</span></div>
-      <a href="#contact" class="sv-btn" data-tel="+48576196906">→ Umów Wycenę</a>
+      <a href="#contact" class="sv-btn">→ Kontakt z serwisem</a>
     </div>
   </div>
 
@@ -1094,7 +1121,7 @@ footer{
       <div class="sv-name">Pozostałe<br>Usługi</div>
       <div class="sv-desc">Pełna obsługa serwisowa w jednym miejscu. Wymiana oleju, przeglądy, filtry, konsultacje. Masz inny problem? Zadzwoń — znajdziemy rozwiązanie.</div>
       <div class="sv-tags"><span class="sv-tag">Wymiana Oleju</span><span class="sv-tag">Przegląd</span><span class="sv-tag">Filtry</span><span class="sv-tag">Konsultacje</span></div>
-      <a href="#contact" class="sv-btn" data-tel="+48576196906">→ Zadzwoń</a>
+      <a href="#contact" class="sv-btn">→ Kontakt z serwisem</a>
     </div>
   </div>
 </section>
@@ -1150,19 +1177,13 @@ footer{
       <div class="s-label">// Opinie Klientów</div>
       <h2 class="s-title" style="margin-bottom: 0px">MÓWIĄ<br><span class="r">O NAS</span></h2>
     </div>
-    <div class="r-rating">
-      <div class="r-score">5.0</div>
-      <div class="r-stars" id="r-stars"></div>
-      <div class="r-source">Google Maps · 13+ opinii</div>
-    </div>
   </div>
-  <div class="reviews-track-wrap">
-    <div class="reviews-track" id="r-track" style="transform: translateX(-1089px)"><div class="r-card"><div class="r-quote">"</div><div class="r-text">Wszystko elegancko, zmiana kół i sprężyny, chłopaki uwinęli się w pół dnia. Będę odwiedzać.</div><div class="r-author">Maciej H.</div><div class="r-date">Miesiąc temu</div></div><div class="r-card"><div class="r-quote">"</div><div class="r-text">Pełny profesjonalizm i bardzo szybkie terminy. Uratowali mnie z wymianą opon w ekspresowym terminie.</div><div class="r-author">Rafał T.</div><div class="r-date">8 miesięcy temu</div></div><div class="r-card"><div class="r-quote">"</div><div class="r-text">Bardzo fajny serwis. Wszystko zrobione uczciwie i bez kombinowania. Normalne, ludzkie podejście. Na pewno wrócę.</div><div class="r-author">Robert W.</div></div><div class="r-card"><div class="r-quote">"</div><div class="r-text">Świetny warsztat. Bardzo sprawna wymiana oleju i filtrów – niecałe 40 minut – w miłej atmosferze.</div><div class="r-author">Bartosz W.</div><div class="r-date">7 miesięcy temu</div></div><div class="r-card"><div class="r-quote">"</div><div class="r-text">Serwisuje tu Kia Stinger i nie mam się do czego przyczepić. Pełen kosztorys z robocizną przed naprawą – zero niespodzianek.</div><div class="r-author">Rafał P.</div><div class="r-date">8 miesięcy temu</div></div><div class="r-card"><div class="r-quote">"</div><div class="r-text">Najlepsi rzemieślnicy we Wrocławiu. Zrobili szybko i sprawnie, znaleźli problem i go rozwiązali.</div><div class="r-author">Andrey</div><div class="r-date">10 miesięcy temu</div></div><div class="r-card"><div class="r-quote">"</div><div class="r-text">Szybko znaleźli i rozwiązali problem, czego nie udało się w innych serwisach.</div><div class="r-author">Kolya Y.</div><div class="r-date">8 miesięcy temu</div></div><div class="r-card"><div class="r-quote">"</div><div class="r-text">Kontakt, terminy, realizacja – wszystko szybko, sprawnie i bezbłędnie!</div><div class="r-author">Ayo</div><div class="r-date">5 miesięcy temu</div></div><div class="r-card"><div class="r-quote">"</div><div class="r-text">Niezawodny serwis samochodowy. Szybko, profesjonalnie i bezproblemowo. Zdecydowanie polecam!</div><div class="r-author">Karolina S.</div><div class="r-date">3 tygodnie temu</div></div></div>
+  <div class="reviews-track-wrap" tabindex="0" role="region" aria-label="Opinie klientów">
+    <div class="reviews-track" id="r-track"><div class="r-card"><div class="r-quote">"</div><div class="r-text">Wszystko elegancko, zmiana kół i sprężyny, chłopaki uwinęli się w pół dnia. Będę odwiedzać.</div><div class="r-author">Maciej H.</div></div><div class="r-card"><div class="r-quote">"</div><div class="r-text">Pełny profesjonalizm i bardzo szybkie terminy. Uratowali mnie z wymianą opon w ekspresowym terminie.</div><div class="r-author">Rafał T.</div></div><div class="r-card"><div class="r-quote">"</div><div class="r-text">Bardzo fajny serwis. Wszystko zrobione uczciwie i bez kombinowania. Normalne, ludzkie podejście. Na pewno wrócę.</div><div class="r-author">Robert W.</div></div><div class="r-card"><div class="r-quote">"</div><div class="r-text">Świetny warsztat. Bardzo sprawna wymiana oleju i filtrów – niecałe 40 minut – w miłej atmosferze.</div><div class="r-author">Bartosz W.</div></div><div class="r-card"><div class="r-quote">"</div><div class="r-text">Serwisuje tu Kia Stinger i nie mam się do czego przyczepić. Pełen kosztorys z robocizną przed naprawą – zero niespodzianek.</div><div class="r-author">Rafał P.</div></div><div class="r-card"><div class="r-quote">"</div><div class="r-text">Najlepsi rzemieślnicy we Wrocławiu. Zrobili szybko i sprawnie, znaleźli problem i go rozwiązali.</div><div class="r-author">Andrey</div></div><div class="r-card"><div class="r-quote">"</div><div class="r-text">Szybko znaleźli i rozwiązali problem, czego nie udało się w innych serwisach.</div><div class="r-author">Kolya Y.</div></div><div class="r-card"><div class="r-quote">"</div><div class="r-text">Kontakt, terminy, realizacja – wszystko szybko, sprawnie i bezbłędnie!</div><div class="r-author">Ayo</div></div><div class="r-card"><div class="r-quote">"</div><div class="r-text">Niezawodny serwis samochodowy. Szybko, profesjonalnie i bezproblemowo. Zdecydowanie polecam!</div><div class="r-author">Karolina S.</div></div></div>
   </div>
-  <div class="r-nav">
-    <button class="r-btn" id="r-prev">←</button>
-    <div class="r-dots" id="r-dots"><div class="r-dot"></div><div class="r-dot active"></div><div class="r-dot"></div></div>
-    <button class="r-btn" id="r-next">→</button>
+  <div class="r-nav" hidden>
+    <button type="button" class="r-btn" id="r-prev" aria-label="Poprzednie opinie" aria-controls="r-track">←</button>
+    <button type="button" class="r-btn" id="r-next" aria-label="Następne opinie" aria-controls="r-track">→</button>
   </div>
 </section>
 
@@ -1175,6 +1196,7 @@ footer{
       <div class="c-info-block">
         <div class="c-label">Adres</div>
         <div class="c-value">ul. Zenona Miriama Przesmyckiego 25<br>51-151 Wrocław, Psie Pole</div>
+        <a class="directions-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=ul.%20Zenona%20Miriama%20Przesmyckiego%2025%2C%2051-151%20Wroc%C5%82aw">Wyznacz trasę w Google Maps →</a>
       </div>
       <div class="c-info-block">
         <div class="c-label">Godziny Pracy</div>
@@ -1185,7 +1207,7 @@ footer{
         <div class="c-note">* W pilnych przypadkach — zadzwoń</div>
       </div>
       <div class="c-map">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2504.1!2d17.0582!3d51.1422!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sul.+Przesmyckiego+25+Wroc%C5%82aw!5e0!3m2!1spl!2spl!4v1" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe title="Mapa dojazdu do SAAP Service we Wrocławiu" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2504.1!2d17.0582!3d51.1422!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sul.+Przesmyckiego+25+Wroc%C5%82aw!5e0!3m2!1spl!2spl!4v1" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         <div class="c-map-overlay">
           <div class="c-pin"></div>
           <div class="c-pin-label">SAAP Service · ul. Przesmyckiego 25</div>
@@ -1232,240 +1254,140 @@ footer{
 </footer>
 
 <script>
-document.addEventListener('DOMContentLoaded', function() {
+'use strict';
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const mobile = window.matchMedia('(max-width: 900px)');
 
-/* ── CURSOR ─────────────────────────────────────────────────── */
-const cur = document.getElementById('cursor');
-let cx = 0, cy = 0, tx = 0, ty = 0;
-if (cur) {
-  document.addEventListener('mousemove', e => { tx = e.clientX; ty = e.clientY; });
-  (function loop() {
-    cx += (tx - cx) * .14; cy += (ty - cy) * .14;
-    cur.style.left = cx + 'px'; cur.style.top = cy + 'px';
-    requestAnimationFrame(loop);
-  })();
-  document.querySelectorAll('a,button,.why-card,.t-card,.r-card,.g-item,.c-card,.sv-block').forEach(el => {
-    el.addEventListener('mouseenter', () => cur.classList.add('big'));
-    el.addEventListener('mouseleave', () => cur.classList.remove('big'));
-  });
-}
+const nav = document.getElementById('nav');
+function updateNav() { nav.classList.toggle('sc', scrollY > 60); }
+updateNav();
+window.addEventListener('scroll', updateNav, {passive:true});
 
-/* ── NAV SCROLL ─────────────────────────────────────────────── */
-window.addEventListener('scroll', () => {
-  const n=document.getElementById('nav'); if(n) n.classList.toggle('sc', scrollY > 60);
-});
-
-/* ── SMOOTH SCROLL (no scrollIntoView) ─────────────────────── */
-function smoothScrollTo(targetY, duration) {
-  const startY = window.scrollY;
-  const diff = targetY - startY;
-  let start;
-  function step(timestamp) {
-    if (!start) start = timestamp;
-    const elapsed = timestamp - start;
-    const progress = Math.min(elapsed / duration, 1);
-    const ease = 1 - Math.pow(1 - progress, 3);
-    window.scrollTo(0, startY + diff * ease);
-    if (progress < 1) requestAnimationFrame(step);
-  }
-  requestAnimationFrame(step);
-}
-document.querySelectorAll('a[href^="#"]').forEach(a => {
-  a.addEventListener('click', e => {
-    const href = a.getAttribute('href');
-    if (href === '#') { e.preventDefault(); smoothScrollTo(0, 700); return; }
-    const target = document.querySelector(href);
-    if (target) {
-      e.preventDefault();
-      const top = target.offsetTop - 80;
-      smoothScrollTo(top, 700);
-    }
-  });
-});
-
-
-/* ── GSAP ANIMATIONS ────────────────────────────────────────── */
-gsap.registerPlugin(ScrollTrigger);
-
-// Hero entrance
-const tl = gsap.timeline({ delay: .15 });
-tl.to('#h-t',   { clipPath: 'inset(0% 0 0 0)', duration: .9, ease: 'power3.out' })
-  .to('#h-s',   { clipPath: 'inset(0% 0 0 0)', duration: .65, ease: 'power3.out' }, '-=.5')
-  .to('#h-ey',  { opacity: 1, y: 0, duration: .5, ease: 'power2.out' }, '-=.45')
-  .to('#h-bot', { opacity: 1, y: 0, duration: .55, ease: 'power2.out' }, '-=.3');
-
-// Magnetic main button
-const mb = document.getElementById('main-btn');
-if (mb) mb.addEventListener('mousemove', e => {
-  const r = mb.getBoundingClientRect();
-  const dx = e.clientX - (r.left + r.width / 2);
-  const dy = e.clientY - (r.top + r.height / 2);
-  gsap.to(mb, { x: dx * .2, y: dy * .2, duration: .3, ease: 'power2.out' });
-});
-if (mb) mb.addEventListener('mouseleave', () => gsap.to(mb, { x: 0, y: 0, duration: .55, ease: 'elastic.out(1,.5)' }));
-
-// Scroll reveal helper
-function reveal(sel, stagger) {
-  gsap.utils.toArray(sel).forEach((el, i) => {
-    gsap.to(el, {
-      opacity: 1, y: 0, duration: .65, delay: stagger ? i * stagger : 0,
-      ease: 'power2.out',
-      scrollTrigger: { trigger: el, start: 'top 88%', once: true }
-    });
-  });
-}
-reveal('.s-label'); reveal('.s-title');
-reveal('.a-stat', .08); reveal('.why-card', .07); reveal('.sv-block', .04);
-reveal('.g-item', .04);
-
-// Counter animation
-document.querySelectorAll('.counter').forEach(el => {
-  ScrollTrigger.create({
-    trigger: el, start: 'top 85%', once: true,
-    onEnter: () => gsap.to({ v: 0 }, {
-      v: +el.dataset.target, duration: 2.2, ease: 'power2.out',
-      onUpdate: function () { el.textContent = Math.round(this.targets()[0].v); }
-    })
-  });
-});
-
-/* ── STARS ──────────────────────────────────────────────────── */
-const se = document.getElementById('r-stars');
-if (se) for (let i = 0; i < 5; i++) {
-  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-  svg.setAttribute('viewBox', '0 0 24 24');
-  svg.style.cssText = 'width:16px;height:16px;';
-  svg.innerHTML = `<defs><clipPath id="sc${i}"><rect x="0" y="0" width="0" height="24"/></clipPath></defs>
-    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#222"/>
-    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#8B0000" clip-path="url(#sc${i})"/>`;
-  se.appendChild(svg);
-  ScrollTrigger.create({
-    trigger: se, start: 'top 85%', once: true,
-    onEnter: () => setTimeout(() => gsap.to(svg.querySelector('rect'), { attr: { width: 24 }, duration: .4, ease: 'power2.out' }), i * 120)
-  });
-}
-
-/* ── REVIEWS CAROUSEL ───────────────────────────────────────── */
-const revs = [
-  { t: 'Wszystko elegancko, zmiana kół i sprężyny, chłopaki uwinęli się w pół dnia. Będę odwiedzać.', a: 'Maciej H.', d: 'Miesiąc temu' },
-  { t: 'Pełny profesjonalizm i bardzo szybkie terminy. Uratowali mnie z wymianą opon w ekspresowym terminie.', a: 'Rafał T.', d: '8 miesięcy temu' },
-  { t: 'Bardzo fajny serwis. Wszystko zrobione uczciwie i bez kombinowania. Normalne, ludzkie podejście. Na pewno wrócę.', a: 'Robert W.', d: '' },
-  { t: 'Świetny warsztat. Bardzo sprawna wymiana oleju i filtrów – niecałe 40 minut – w miłej atmosferze.', a: 'Bartosz W.', d: '7 miesięcy temu' },
-  { t: 'Serwisuje tu Kia Stinger i nie mam się do czego przyczepić. Pełen kosztorys z robocizną przed naprawą – zero niespodzianek.', a: 'Rafał P.', d: '8 miesięcy temu' },
-  { t: 'Najlepsi rzemieślnicy we Wrocławiu. Zrobili szybko i sprawnie, znaleźli problem i go rozwiązali.', a: 'Andrey', d: '10 miesięcy temu' },
-  { t: 'Szybko znaleźli i rozwiązali problem, czego nie udało się w innych serwisach.', a: 'Kolya Y.', d: '8 miesięcy temu' },
-  { t: 'Kontakt, terminy, realizacja – wszystko szybko, sprawnie i bezbłędnie!', a: 'Ayo', d: '5 miesięcy temu' },
-  { t: 'Niezawodny serwis samochodowy. Szybko, profesjonalnie i bezproblemowo. Zdecydowanie polecam!', a: 'Karolina S.', d: '3 tygodnie temu' },
-];
-
-const track = document.getElementById('r-track');
-const dotsEl = document.getElementById('r-dots');
-let rIdx = 0;
-let rTimer;
-if (track) track.innerHTML = '';
-if (dotsEl) dotsEl.innerHTML = '';
-
-const VISIBLE = 3;
-
-revs.forEach(rv => {
-  const card = document.createElement('div');
-  card.className = 'r-card';
-  card.innerHTML = `<div class="r-quote">"</div><div class="r-text">${rv.t}</div><div class="r-author">${rv.a}</div>${rv.d ? `<div class="r-date">${rv.d}</div>` : ''}`;
-  track.appendChild(card);
-});
-
-const totalPages = Math.ceil(revs.length / VISIBLE);
-for (let i = 0; i < totalPages; i++) {
-  const dot = document.createElement('div');
-  dot.className = 'r-dot' + (i === 0 ? ' active' : '');
-  dot.addEventListener('click', () => goTo(i * VISIBLE));
-  dotsEl.appendChild(dot);
-}
-
-function updateDots() {
-  const page = Math.floor(rIdx / VISIBLE);
-  dotsEl.querySelectorAll('.r-dot').forEach((d, i) => d.classList.toggle('active', i === page));
-}
-
-function goTo(idx) {
-  rIdx = Math.max(0, Math.min(idx, revs.length - VISIBLE));
-  const cardW = track.querySelector('.r-card').offsetWidth + 3;
-  track.style.transform = `translateX(-${rIdx * cardW}px)`;
-  updateDots();
-}
-
-const rPrev=document.getElementById('r-prev'); if(rPrev) rPrev.addEventListener('click', () => { goTo(rIdx - VISIBLE); resetTimer(); });
-const rNext=document.getElementById('r-next'); if(rNext) rNext.addEventListener('click', () => { goTo(rIdx + VISIBLE < revs.length ? rIdx + VISIBLE : 0); resetTimer(); });
-
-function resetTimer() {
-  clearInterval(rTimer);
-  rTimer = setInterval(() => { goTo(rIdx + VISIBLE < revs.length ? rIdx + VISIBLE : 0); }, 5000);
-}
-resetTimer();
-
-const tw = document.querySelector('.reviews-track-wrap');
-
-/* ── CENNIK TABS ───────────────────────────────────────────── */
-document.querySelectorAll('.cennik-tab').forEach(tab => {
-  tab.addEventListener('click', () => {
-    document.querySelectorAll('.cennik-tab').forEach(t => t.classList.remove('active'));
-    document.querySelectorAll('.cennik-panel').forEach(p => p.classList.remove('active'));
-    tab.classList.add('active');
-    document.getElementById('tab-' + tab.dataset.tab).classList.add('active');
-    document.querySelectorAll('#tab-' + tab.dataset.tab + ' .cn-card').forEach(card => {
-      gsap.to(card, { opacity: 1, y: 0, duration: .5, ease: 'power2.out', delay: 0 });
-    });
-  });
-});
-reveal('.cn-card', .06);
-
-if (tw) { tw.addEventListener('mouseenter', () => clearInterval(rTimer)); tw.addEventListener('mouseleave', resetTimer); }
-
-/* ── SV-BTN: desktop → #contact, mobile → tel: ─────────────── */
-document.querySelectorAll('.sv-btn[data-tel]').forEach(btn => {
-  btn.addEventListener('click', e => {
-    if (window.innerWidth >= 900) {
-      e.preventDefault();
-      const contact = document.getElementById('contact');
-      if (contact) smoothScrollTo(contact.offsetTop - 80, 700);
-    } else {
-      e.preventDefault();
-      window.location.href = 'tel:' + btn.dataset.tel;
-    }
-  });
-});
-
-
-/* ── BURGER MENU ────────────────────────────────────────────── */
 const burger = document.getElementById('burger');
-const mobileMenu = document.getElementById('mobile-menu');
-const mLinks = document.querySelectorAll('.m-link');
+const menu = document.getElementById('mobile-menu');
+const menuLinks = Array.from(menu.querySelectorAll('a'));
+let isOpen = false;
+function setMenu(open, restoreFocus = false) {
+  isOpen = open;
+  burger.setAttribute('aria-expanded', String(open));
+  burger.setAttribute('aria-label', open ? 'Zamknij menu' : 'Otwórz menu');
+  burger.classList.toggle('open', open);
+  menu.classList.toggle('open', open);
+  menu.hidden = !open;
+  document.body.style.overflow = open ? 'hidden' : '';
+  if (open) menuLinks[0]?.focus();
+  if (restoreFocus && mobile.matches) burger.focus();
+}
+burger.hidden = false;
+document.documentElement.classList.add('has-mobile-menu');
+burger.addEventListener('click', () => setMenu(!isOpen, isOpen));
+mobile.addEventListener('change', () => { if (!mobile.matches && isOpen) setMenu(false); });
+menuLinks.forEach(link => link.addEventListener('click', () => {
+  setMenu(false);
+  const target = document.getElementById(link.hash.slice(1));
+  if (target) {
+    target.tabIndex = -1;
+    target.focus({preventScroll:true});
+  }
+}));
+document.addEventListener('keydown', event => {
+  if (!isOpen) return;
+  if (event.key === 'Escape') { event.preventDefault(); setMenu(false, true); }
+  if (event.key !== 'Tab') return;
+  const last = menuLinks[menuLinks.length - 1];
+  if (!event.shiftKey && document.activeElement === last) {
+    event.preventDefault(); burger.focus();
+  } else if (event.shiftKey && document.activeElement === burger) {
+    event.preventDefault(); last.focus();
+  }
+});
 
-function openMenu() {
-  burger.classList.add('open');
-  mobileMenu.classList.add('open');
-  document.body.style.overflow = 'hidden';
-  mLinks.forEach((a, i) => {
-    setTimeout(() => { a.style.transitionDelay = (i * 60) + 'ms'; }, 0);
+const tablist = document.querySelector('.cennik-tabs');
+const tabs = Array.from(tablist.querySelectorAll('[role=tab]'));
+function activateTab(selected, focus = false) {
+  tabs.forEach(tab => {
+    const active = tab === selected;
+    const panel = document.getElementById(tab.getAttribute('aria-controls'));
+    tab.classList.toggle('active', active);
+    tab.setAttribute('aria-selected', String(active));
+    tab.tabIndex = active ? 0 : -1;
+    panel.hidden = !active;
   });
+  if (focus) selected.focus();
 }
-function closeMenu() {
-  burger.classList.remove('open');
-  mobileMenu.classList.remove('open');
-  document.body.style.overflow = '';
-  mLinks.forEach(a => { a.style.transitionDelay = '0ms'; });
+tabs.forEach((tab, index) => {
+  const panel = document.getElementById(tab.getAttribute('aria-controls'));
+  panel.setAttribute('role','tabpanel');
+  panel.setAttribute('aria-labelledby',tab.id);
+  panel.tabIndex = 0;
+  tab.addEventListener('click', () => activateTab(tab));
+  tab.addEventListener('keydown', event => {
+    let next;
+    if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
+    else if (event.key === 'ArrowLeft') next = (index + tabs.length - 1) % tabs.length;
+    else if (event.key === 'Home') next = 0;
+    else if (event.key === 'End') next = tabs.length - 1;
+    else return;
+    event.preventDefault();
+    activateTab(tabs[next], true);
+  });
+});
+activateTab(tabs[0]);
+tablist.hidden = false;
+tablist.closest('section').classList.add('price-interactive');
+
+const reviews = document.querySelector('.reviews-track-wrap');
+const track = document.getElementById('r-track');
+const prev = document.getElementById('r-prev');
+const next = document.getElementById('r-next');
+function updateReviewButtons() {
+  prev.setAttribute('aria-disabled', String(reviews.scrollLeft <= 1));
+  next.setAttribute('aria-disabled', String(reviews.scrollLeft >= reviews.scrollWidth - reviews.clientWidth - 1));
+}
+function moveReviews(direction, button) {
+  if (button.getAttribute('aria-disabled') === 'true') return;
+  const cards = track.children;
+  const step = cards[1].offsetLeft - cards[0].offsetLeft;
+  const columns = Number(getComputedStyle(track).getPropertyValue('--review-columns')) || 1;
+  reviews.scrollTo({left: (Math.round(reviews.scrollLeft / step) + direction * columns) * step,
+    behavior: reducedMotion.matches ? 'instant' : 'smooth'});
+}
+prev.addEventListener('click', () => moveReviews(-1, prev));
+next.addEventListener('click', () => moveReviews(1, next));
+reviews.addEventListener('scroll', updateReviewButtons, {passive:true});
+window.addEventListener('resize', updateReviewButtons, {passive:true});
+prev.parentElement.hidden = false;
+updateReviewButtons();
+
+const heroVideo = document.querySelector('.h-video video');
+const cursor = document.getElementById('cursor');
+function syncMotion() {
+  if (reducedMotion.matches) heroVideo?.pause();
+  else heroVideo?.play().catch(() => {});
+}
+syncMotion();
+reducedMotion.addEventListener('change', syncMotion);
+if (cursor && window.matchMedia('(pointer: fine)').matches) {
+  document.addEventListener('pointermove', event => {
+    cursor.style.left = event.clientX + 'px';
+    cursor.style.top = event.clientY + 'px';
+  }, {passive:true});
 }
 
-if (burger) burger.addEventListener('click', () => {
-  burger.classList.contains('open') ? closeMenu() : openMenu();
-});
-mLinks.forEach(a => {
-  a.addEventListener('click', () => { closeMenu(); });
-});
-
-
+// Decoration only: static content and every control work without the CDN.
+window.addEventListener('load', () => {
+  if (!window.gsap || !window.ScrollTrigger) return;
+  const gsap = window.gsap;
+  gsap.registerPlugin(window.ScrollTrigger);
+  const media = gsap.matchMedia();
+  media.add('(prefers-reduced-motion: no-preference)', () => {
+    document.querySelectorAll('.s-label, .s-title').forEach(element => {
+      gsap.fromTo(element, { y: 12 }, {
+        y: 0, duration: .45, clearProps: 'transform',
+        scrollTrigger: { trigger: element, start: 'top 88%', once: true }
+      });
+    });
+  });
 });
 </script>
-
-
 </body></html>
